@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": ".github/hooks/scripts/init-audit-log.sh",
+        "timeout": 10
+      }
+    ]
+  }
+}
